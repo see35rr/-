@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品集目录 | Portfolio Index</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+        :root {
+            --primary: #0f172a;
+            --accent: #b45309;
+            --bg-gradient: radial-gradient(circle at top right, #f8fafc, #f1f5f9);
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Serif SC', serif;
+            background: var(--bg-gradient);
+            color: #1e293b;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        .mesh-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(30, 58, 138, 0.05) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(180, 83, 9, 0.05) 0px, transparent 50%);
+            z-index: -1;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+            margin-bottom: 2rem;
+            border-radius: 2rem;
+        }
+
+        .category-header {
+            border-left: 4px solid var(--accent);
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .category-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: -0.025em;
+        }
+
+        .sub-category-title {
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 1rem;
+            opacity: 0.8;
+        }
+
+        .work-link {
+            display: block;
+            padding: 0.75rem 1rem;
+            border-radius: 0.75rem;
+            transition: all 0.2s;
+            text-decoration: none;
+            color: #334155;
+            border: 1px solid transparent;
+        }
+
+        .work-link:hover {
+            background: white;
+            border-color: rgba(180, 83, 9, 0.2);
+            color: var(--accent);
+            transform: translateX(4px);
+        }
+
+        .work-title {
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .work-meta {
+            font-size: 0.75rem;
+            color: #94a3b8;
+            margin-top: 2px;
+        }
+
+        .award-tag {
+            display: inline-block;
+            font-size: 0.7rem;
+            padding: 1px 6px;
+            border-radius: 4px;
+            background: #fef3c7;
+            color: #92400e;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+
+        .list-counter {
+            color: #cbd5e1;
+            font-family: monospace;
+            margin-right: 8px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body class="p-6 md:p-16">
+    <div class="mesh-bg"></div>
+
+    <div class="max-w-5xl mx-auto">
+        <!-- Header -->
+        <header class="mb-16">
+            <h1 class="text-5xl font-black text-slate-900 tracking-tighter italic mb-4">WORKS <span class="text-amber-700 not-italic">PORTFOLIO</span></h1>
+            <p class="text-slate-400 font-medium border-t border-slate-200 pt-4 inline-block">作品集完整目录 · 点击标题可跳转至原文</p>
+        </header>
+
+        <!-- 一、新闻作品 -->
+        <section class="glass-card p-8 md:p-12">
+            <div class="category-header">
+                <h2 class="category-title">一、新闻作品</h2>
+            </div>
+
+            <div class="space-y-12">
+                <!-- (一) 长篇报道 -->
+                <div>
+                    <h3 class="sub-category-title">（一）长篇报道</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+                        <a href="#" class="work-link">
+                            <span class="list-counter">01</span><span class="work-title">九阳：“公益厨房”的杠杆，撬动希望</span>
+                            <div class="work-meta">《公益时报》发布</div>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">02</span><span class="work-title">“爱暖万家”与“爱心妈妈”体系的深度互融</span>
+                            <div class="work-meta">《公益时报》发布</div>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">03</span><span class="work-title">“京山”变“金山”：“新三农”视角下公益支持的乡村蝶变</span>
+                            <div class="work-meta">《公益时报》发布</div>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">04</span><span class="work-title">当公益遇上互联网——在新业态中寻找乡村振兴的广阔天地</span>
+                            <div class="work-meta">《公益时报》发布</div>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">05</span><span class="work-title">2024东润杯·全国青少年足球总决赛：足球少年，益起追梦</span>
+                            <div class="work-meta">《公益时报》发布</div>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">06</span><span class="work-title">Hā！艺术就在楼下转角——当一个新兴艺术空间扎根长沙老社区</span>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">07</span><span class="work-title">谢凤姣：边城小药师 心有大信念</span>
+                            <div class="work-meta">新湖南发布</div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- (二) 经济新闻 -->
+                <div>
+                    <h3 class="sub-category-title">（二）经济新闻</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+                        <a href="#" class="work-link">
+                            <span class="list-counter">01</span><span class="work-title">晨鸣纸业被指“持续经营能力存重大不确定性”</span>
+                            <div class="work-meta">新华社《经济参考报》</div>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">02</span><span class="work-title">酒鬼酒预计上半年净利润同比下滑超九成</span>
+                            <div class="work-meta">新华社《经济参考报》</div>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">03</span><span class="work-title">因信披违法被监管处罚*ST聆达重整前景未明</span>
+                            <div class="work-meta">新华社《经济参考报》</div>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">04</span><span class="work-title">华维设计跨界并购公司业绩引投资者关注</span>
+                            <div class="work-meta">新华社《经济参考报》</div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- (三) 数据新闻 -->
+                <div>
+                    <h3 class="sub-category-title">（三）数据新闻</h3>
+                    <a href="#" class="work-link max-w-2xl">
+                        <span class="list-counter">01</span><span class="work-title">异化的人际网：“断亲”中的社交解绑与重构</span>
+                        <span class="award-tag">第九届中国数据新闻大赛优秀奖</span>
+                    </a>
+                </div>
+
+                <!-- (四) 新闻评论 -->
+                <div>
+                    <h3 class="sub-category-title">（四）新闻评论</h3>
+                    <div class="space-y-2">
+                        <a href="#" class="work-link">
+                            <span class="list-counter">01</span><span class="work-title">“回哪过年”不该成为团圆的阻碍</span><span class="work-meta ml-2">（红网发布）</span>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">02</span><span class="work-title">300万康复费被卷走，莫让特殊患儿家庭寒了心</span><span class="work-meta ml-2">（红网发布）</span>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">03</span><span class="work-title">大病患者屡被骗，“配捐骗局”何以终结</span><span class="work-meta ml-2">（红网发布）</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- (五) 会议新闻稿 -->
+                <div>
+                    <h3 class="sub-category-title">（五）会议新闻稿</h3>
+                    <div class="space-y-2">
+                        <a href="#" class="work-link">
+                            <span class="list-counter">01</span><span class="work-title">聚力赋能，网育新人！2024年湖南省高校网络育人能力提升训练营</span>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">02</span><span class="work-title">2023年度湖南省普通高校辅导员上岗培训班顺利开班</span>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">03</span><span class="work-title">校长刘仲华调研团学、校友、保卫工作</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- (六) 活动新闻稿 -->
+                <div>
+                    <h3 class="sub-category-title">（六）活动新闻稿</h3>
+                    <div class="space-y-2">
+                        <a href="#" class="work-link">
+                            <span class="list-counter">01</span><span class="work-title">湖南师范大学：推动全民国家安全教育“走新”又“走心”</span>
+                        </a>
+                        <a href="#" class="work-link">
+                            <span class="list-counter">02</span><span class="work-title">外国语学院暑期社会实践团开展“华夏傩韵”课程</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 二、论文 -->
+        <section class="glass-card p-8 md:p-12">
+            <div class="category-header">
+                <h2 class="category-title">二、论文</h2>
+            </div>
+            <div class="space-y-4">
+                <a href="#" class="work-link">
+                    <span class="list-counter">(一)</span><span class="work-title">《浅谈智能情感陪护产品推动家庭数字反哺的实践机制》</span>
+                    <div class="work-meta">《华声》期刊发布</div>
+                </a>
+                <a href="#" class="work-link">
+                    <span class="list-counter">(二)</span><span class="work-title">传媒全球化语境下主流媒体的时代机遇与现实困境探析——以默多克新闻集团为例</span>
+                </a>
+                <a href="#" class="work-link">
+                    <span class="list-counter">(三)</span><span class="work-title">社交密码还是社交雷区：拟剧理论下的MBTI现象</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- 三、广播稿 -->
+        <section class="glass-card p-8 md:p-12">
+            <div class="category-header">
+                <h2 class="category-title">三、广播稿</h2>
+            </div>
+            <a href="#" class="work-link">
+                <span class="list-counter">01</span><span class="work-title">热血绘就梦想，小镇新青年力拥新时代</span>
+                <span class="award-tag" style="background: #dcfce7; color: #166534;">湖南省高校优秀广播电视节目一等奖</span>
+            </a>
+        </section>
+
+        <!-- 四、文案 -->
+        <section class="glass-card p-8 md:p-12">
+            <div class="category-header">
+                <h2 class="category-title">四、文案</h2>
+            </div>
+            <div class="space-y-8">
+                <div>
+                    <h3 class="sub-category-title">（一）学院奖获奖文案</h3>
+                    <div class="space-y-2">
+                        <a href="#" class="work-link italic">
+                            “北纬35度植萃，知晓肌肤的360度。” —— 鲁南制药-晓平
+                        </a>
+                        <a href="#" class="work-link italic">
+                            “一膜入口，通往健康入口。” —— 华润紫竹-蜂胶口腔膜
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="sub-category-title">（二）大广赛获奖文案</h3>
+                    <a href="#" class="work-link italic">
+                        “28天，点亮你的肌肤愿望。” —— HBN <span class="award-tag">湖南省三等奖</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 五、公众号推文 -->
+        <section class="glass-card p-8 md:p-12">
+            <div class="category-header">
+                <h2 class="category-title">五、公众号推文</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+                <a href="#" class="work-link text-sm"><span class="list-counter">01</span>师大之星 | 青春礼成！璀璨“星”光绘就麓山芳华</a>
+                <a href="#" class="work-link text-sm"><span class="list-counter">02</span>师大之星 | 镜头定格！把湖南师大谱写成诗</a>
+                <a href="#" class="work-link text-sm"><span class="list-counter">03</span>师大之星 | 有梦当燃！用努力书写别样青春</a>
+                <a href="#" class="work-link text-sm"><span class="list-counter">04</span>师大之星 | 总决赛倒计时3天！梦想近在眼前</a>
+                <a href="#" class="work-link text-sm"><span class="list-counter">05</span>师大之星 | 总决赛倒计时2天！青春即将绽放</a>
+                <a href="#" class="work-link text-sm"><span class="list-counter">06</span>新传军训曲 | 【军训进行时】“凛”与“欢”的碰撞</a>
+                <a href="#" class="work-link text-sm"><span class="list-counter">07</span>新传军训曲 | 【军训进行时】迷彩背后的故事</a>
+                <a href="#" class="work-link text-sm"><span class="list-counter">08</span>公众号排版设计展示</a>
+            </div>
+        </section>
+
+        <!-- 六、PS海报作品 -->
+        <section class="glass-card p-8 md:p-12 mb-20 bg-slate-900 text-white border-none shadow-2xl">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div>
+                    <h2 class="text-2xl font-bold italic tracking-tight">SIX. PS海报作品</h2>
+                    <p class="text-slate-400 text-sm mt-1">视觉创意与平面设计作品集</p>
+                </div>
+                <a href="#" class="px-8 py-3 bg-white text-slate-900 font-bold rounded-full hover:bg-amber-400 transition-colors">
+                    点击查看详情
+                </a>
+            </div>
+        </section>
+
+        <footer class="text-center text-slate-400 text-xs pb-12">
+            <p>© 2024 作品集个人展示 | 传媒专业方向</p>
+        </footer>
+    </div>
+</body>
+</html>
